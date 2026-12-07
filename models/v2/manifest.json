@@ -1,0 +1,317 @@
+{
+ "version": 1,
+ "files": {
+  "hd/bones-lower.glb": {
+   "file": "hd/bones-lower.glb",
+   "tier": "hd",
+   "region": "bones-lower",
+   "bytes": 988240,
+   "sha256": "bbc470e68ed6af8220fc35bdd3f3731e61a209c86521f741deced2df5610089a",
+   "tris": 177586,
+   "verts": 88923,
+   "nodes": 64,
+   "sources": {
+    "old-higher-res": 63,
+    "za": 1
+   },
+   "fibre_from": {}
+  },
+  "hd/bones-skull.glb": {
+   "file": "hd/bones-skull.glb",
+   "tier": "hd",
+   "region": "bones-skull",
+   "bytes": 1265192,
+   "sha256": "9e2cd2bedc02b5bb03ebdf974b487382d4bae2f9c118eb52635a6ff260a7c858",
+   "tris": 235698,
+   "verts": 117906,
+   "nodes": 51,
+   "sources": {
+    "old-higher-res": 19,
+    "za": 32
+   },
+   "fibre_from": {}
+  },
+  "hd/bones-thorax.glb": {
+   "file": "hd/bones-thorax.glb",
+   "tier": "hd",
+   "region": "bones-thorax",
+   "bytes": 1443040,
+   "sha256": "e653f4196fc593603427490f624ec49410e7adb6831b10ebafb0ea123d2a0f6d",
+   "tris": 289390,
+   "verts": 144808,
+   "nodes": 43,
+   "sources": {
+    "za": 35,
+    "old-higher-res": 7,
+    "old-no-match": 1
+   },
+   "fibre_from": {}
+  },
+  "hd/bones-upper.glb": {
+   "file": "hd/bones-upper.glb",
+   "tier": "hd",
+   "region": "bones-upper",
+   "bytes": 892696,
+   "sha256": "f0ca7c1a1afc6a24b55b511e8769d9acfaed0c259b11c3900ff20bd94bd5a5f6",
+   "tris": 160216,
+   "verts": 80238,
+   "nodes": 64,
+   "sources": {
+    "old-higher-res": 58,
+    "za": 6
+   },
+   "fibre_from": {}
+  },
+  "hd/bones-vertebral.glb": {
+   "file": "hd/bones-vertebral.glb",
+   "tier": "hd",
+   "region": "bones-vertebral",
+   "bytes": 1244148,
+   "sha256": "2220989ba3c6d513b570628308465e461ac1fe12b77f2bd39b66afb0bba8dc9e",
+   "tris": 228924,
+   "verts": 114477,
+   "nodes": 48,
+   "sources": {
+    "old-higher-res": 33,
+    "za": 15
+   },
+   "fibre_from": {}
+  },
+  "hd/head.glb": {
+   "file": "hd/head.glb",
+   "tier": "hd",
+   "region": "head",
+   "bytes": 7908160,
+   "sha256": "32676a5465b90d2daa592e29fc21b49494f42840f1ca1e160bc92337ebd5068a",
+   "tris": 1189917,
+   "verts": 594744,
+   "nodes": 334,
+   "sources": {
+    "za": 263,
+    "old-no-match": 50,
+    "old-higher-res": 21
+   },
+   "fibre_from": {
+    "pca": 15,
+    "attach": 19,
+    "attach1": 32
+   }
+  },
+  "hd/lower.glb": {
+   "file": "hd/lower.glb",
+   "tier": "hd",
+   "region": "lower",
+   "bytes": 7203600,
+   "sha256": "1a7c689a488bab73ac72f7f1d31ff82396f13de8780dc9ffba233eb4c65f8cfc",
+   "tris": 883332,
+   "verts": 443992,
+   "nodes": 332,
+   "sources": {
+    "za": 163,
+    "old-higher-res": 80,
+    "old-no-match": 89
+   },
+   "fibre_from": {
+    "pca": 12,
+    "attach1": 11,
+    "attach": 45
+   }
+  },
+  "hd/trunk.glb": {
+   "file": "hd/trunk.glb",
+   "tier": "hd",
+   "region": "trunk",
+   "bytes": 6433892,
+   "sha256": "34b66fcc8dc4f4c20bbe0a969b268fdbeab2637e73b95ba50d3a709113ebc856",
+   "tris": 989037,
+   "verts": 497602,
+   "nodes": 195,
+   "sources": {
+    "za": 99,
+    "old-higher-res": 93,
+    "old-no-match": 3
+   },
+   "fibre_from": {
+    "attach": 14,
+    "attach1": 8,
+    "pca": 2
+   }
+  },
+  "hd/upper.glb": {
+   "file": "hd/upper.glb",
+   "tier": "hd",
+   "region": "upper",
+   "bytes": 6412552,
+   "sha256": "03452e116fd3c3074d3d586d3ba9c6b4e8803b72502518898b8c41feaf18edb3",
+   "tris": 777579,
+   "verts": 390669,
+   "nodes": 337,
+   "sources": {
+    "za": 156,
+    "old-higher-res": 87,
+    "old-no-match": 94
+   },
+   "fibre_from": {
+    "attach": 57,
+    "attach1": 6,
+    "pca": 5
+   }
+  },
+  "lite/bones-lower.glb": {
+   "file": "lite/bones-lower.glb",
+   "tier": "lite",
+   "region": "bones-lower",
+   "bytes": 344296,
+   "sha256": "07740f17072fe857216f268b6262a63fa8906022c5a83a179316c6d22f8c7c37",
+   "tris": 45032,
+   "verts": 22646,
+   "nodes": 64,
+   "sources": {
+    "old-higher-res": 63,
+    "za": 1
+   },
+   "fibre_from": {}
+  },
+  "lite/bones-skull.glb": {
+   "file": "lite/bones-skull.glb",
+   "tier": "lite",
+   "region": "bones-skull",
+   "bytes": 398520,
+   "sha256": "9288e12e0b8e43cc6c9b5d3b7864937238f7b2d50b24f36aa0a925d525ca016e",
+   "tris": 58893,
+   "verts": 29535,
+   "nodes": 51,
+   "sources": {
+    "old-higher-res": 19,
+    "za": 32
+   },
+   "fibre_from": {}
+  },
+  "lite/bones-thorax.glb": {
+   "file": "lite/bones-thorax.glb",
+   "tier": "lite",
+   "region": "bones-thorax",
+   "bytes": 444516,
+   "sha256": "14b895fa0ea3f6e40af7e5be0ddd6ef416a1f97d5c4f5712b348030cbadac97f",
+   "tris": 72322,
+   "verts": 36273,
+   "nodes": 43,
+   "sources": {
+    "za": 35,
+    "old-higher-res": 7,
+    "old-no-match": 1
+   },
+   "fibre_from": {}
+  },
+  "lite/bones-upper.glb": {
+   "file": "lite/bones-upper.glb",
+   "tier": "lite",
+   "region": "bones-upper",
+   "bytes": 315612,
+   "sha256": "7d13c3e19881deaf180535904429bb2234010baa8e0675b8bf8b62dc4f33ab8d",
+   "tris": 40168,
+   "verts": 20214,
+   "nodes": 64,
+   "sources": {
+    "old-higher-res": 58,
+    "za": 6
+   },
+   "fibre_from": {}
+  },
+  "lite/bones-vertebral.glb": {
+   "file": "lite/bones-vertebral.glb",
+   "tier": "lite",
+   "region": "bones-vertebral",
+   "bytes": 389500,
+   "sha256": "a72015045478fe3703b54dd431ed8280a0a2248d5a3fa229179a72633d91492e",
+   "tris": 57196,
+   "verts": 28615,
+   "nodes": 48,
+   "sources": {
+    "old-higher-res": 33,
+    "za": 15
+   },
+   "fibre_from": {}
+  },
+  "lite/head.glb": {
+   "file": "lite/head.glb",
+   "tier": "lite",
+   "region": "head",
+   "bytes": 2613020,
+   "sha256": "0a712c0fcf27e05f195ae993bc9c60722ac2cc95cfa73fe06110260d4b560740",
+   "tris": 304784,
+   "verts": 152998,
+   "nodes": 334,
+   "sources": {
+    "za": 263,
+    "old-no-match": 50,
+    "old-higher-res": 21
+   },
+   "fibre_from": {
+    "pca": 15,
+    "attach": 19,
+    "attach1": 32
+   }
+  },
+  "lite/lower.glb": {
+   "file": "lite/lower.glb",
+   "tier": "lite",
+   "region": "lower",
+   "bytes": 2428232,
+   "sha256": "d6e870b6be8dc93f8221c4fbed2af5438fb50d8cd2f239017702b21b55fdcf7a",
+   "tris": 225717,
+   "verts": 114287,
+   "nodes": 332,
+   "sources": {
+    "za": 163,
+    "old-higher-res": 80,
+    "old-no-match": 89
+   },
+   "fibre_from": {
+    "pca": 12,
+    "attach1": 11,
+    "attach": 45
+   }
+  },
+  "lite/trunk.glb": {
+   "file": "lite/trunk.glb",
+   "tier": "lite",
+   "region": "trunk",
+   "bytes": 1989992,
+   "sha256": "c57d69ca9a7c6e2e1d0772cbaf761922629ce5fedf6ed3163f73385edec40f27",
+   "tris": 248090,
+   "verts": 125751,
+   "nodes": 195,
+   "sources": {
+    "za": 99,
+    "old-higher-res": 93,
+    "old-no-match": 3
+   },
+   "fibre_from": {
+    "attach": 14,
+    "attach1": 8,
+    "pca": 2
+   }
+  },
+  "lite/upper.glb": {
+   "file": "lite/upper.glb",
+   "tier": "lite",
+   "region": "upper",
+   "bytes": 2224772,
+   "sha256": "9a1a7a550e51c27f3b0dab6b6d45ae2e3be07129811bdef38aed412f75694779",
+   "tris": 198866,
+   "verts": 100658,
+   "nodes": 337,
+   "sources": {
+    "za": 156,
+    "old-higher-res": 87,
+    "old-no-match": 94
+   },
+   "fibre_from": {
+    "attach": 57,
+    "attach1": 6,
+    "pca": 5
+   }
+  }
+ }
+}

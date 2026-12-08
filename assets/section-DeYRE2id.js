@@ -4284,11 +4284,11 @@ void main() {`).replace(`#include <color_fragment>`,`#include <color_fragment>
     // tendon / aponeurosis: pearly cream-white with its own silky fibre texture (replaces the muscle albedo, keeps the AO)
     vec3 tA = tsTex(tsTA, tsPT, tsW, tsF, tsDxT, tsDyT);
     ${g?``:`tsTRo = tsTex(tsTR, tsPT, tsW, tsF, tsDxT, tsDyT);`}
-    vec3 tC = vec3(0.90, 0.85, 0.74) * max(vec3(0.0), vec3(1.0) + (tA - 0.5) * 2.0 * ${l.alb.toFixed(3)});
+    vec3 tC = vec3(0.79, 0.73, 0.62) * max(vec3(0.0), vec3(1.0) + (tA - 0.5) * 2.0 * ${l.alb.toFixed(3)});
     diffuseColor.rgb = mix(diffuseColor.rgb, tC, tsTw);
   }`:``}`).replace(`#include <roughnessmap_fragment>`,`#include <roughnessmap_fragment>
   roughnessFactor = clamp(roughnessFactor * (1.0 + (tsRo.r - 0.5) * 2.0 * ${r.r.toFixed(3)}), 0.04, 1.0);
-  ${h?`roughnessFactor = mix(roughnessFactor, clamp(0.3 * (1.0 + (tsTRo.r - 0.5) * 2.0 * ${l.r.toFixed(3)}), 0.1, 1.0), tsTw);`:``}`).replace(`#include <normal_fragment_maps>`,`#include <normal_fragment_maps>
+  ${h?`roughnessFactor = mix(roughnessFactor, clamp(0.4 * (1.0 + (tsTRo.r - 0.5) * 2.0 * ${l.r.toFixed(3)}), 0.1, 1.0), tsTw);`:``}`).replace(`#include <normal_fragment_maps>`,`#include <normal_fragment_maps>
   {
     vec3 dObj = tsNrm(tsN, tsP, tsW, tsF, tsDx, tsDy) * ${m.toFixed(3)} * tsFade;
     ${h?`if (tsTw > 0.004) {
@@ -4315,4 +4315,4 @@ void main() {`).replace(`#include <color_fragment>`,`#include <color_fragment>
     totalEmissiveRadiance += diffuseColor.rgb * tsDeep * max(tsWrap, 0.0) * ${r.sss.toFixed(3)} * 2.0 * tsSss;
     float tsFr = pow(1.0 - clamp(dot(normal, normalize(vViewPosition)), 0.0, 1.0), 2.5);
     totalEmissiveRadiance += diffuseColor.rgb * tsDeep * tsFr * (0.35 + 0.65 * clamp(tsNL + 0.4, 0.0, 1.0)) * ${r.back.toFixed(3)} * tsSss;
-  }`)};let x=e.customProgramCacheKey?.()??``;return e.customProgramCacheKey=()=>`${x}|ts${t}${f?`f`:d?`x`:``}${h?`t`:``}${g?`l`:``}${m.toFixed(2)}${n.sharp??4}`,e}var Sf={current:null},Cf={sag:new B(1,0,0),cor:new B(0,0,1),axial:new B(0,1,0)},wf={sag:`Sagittal`,cor:`Coronal`,axial:`Axial`};function Tf(e,t){let n=t===`sag`?`x`:t===`cor`?`z`:`y`;return[e.min[n],e.max[n]]}function Ef(e,t,n,r){let i=Cf[t];e.normal.copy(i).multiplyScalar(r?1:-1),e.constant=r?-n:n}var Df=new Gn(`#c4655b`);function Of(e,t){let n=Df.clone().lerp(e,.35);return new Oe({color:n,roughness:.85,metalness:0,side:1,clippingPlanes:t,emissive:n.clone().multiplyScalar(.35),emissiveIntensity:.6})}export{Ou as _,Of as a,go as b,xf as c,uf as d,Xd as f,Qu as g,su as h,Tf as i,rf as l,Jd as m,Cf as n,Ef as o,Yd as p,Sf as r,$d as s,wf as t,ff as u,Du as v,fl as y};
+  }`)};let x=e.customProgramCacheKey?.()??``;return e.customProgramCacheKey=()=>`${x}|ts${t}${f?`f`:d?`x`:``}${h?`t`:``}${g?`l`:``}${m.toFixed(2)}${n.sharp??4}`,e}var Sf={current:null},Cf={sag:new B(1,0,0),cor:new B(0,0,1),axial:new B(0,1,0)},wf={sag:`Sagittal`,cor:`Coronal`,axial:`Axial`};function Tf(e,t){let n=t===`sag`?`x`:t===`cor`?`z`:`y`;return[e.min[n],e.max[n]]}function Ef(e,t,n,r){let i=Cf[t];e.normal.copy(i).multiplyScalar(r?1:-1),e.constant=r?-n:n}var Df=new Gn(`#c4655b`);function Of(e,t){let n=Df.clone().lerp(e,.35);return new Oe({color:n,roughness:.85,metalness:0,side:1,clippingPlanes:t,emissive:n.clone().multiplyScalar(.35),emissiveIntensity:.6})}export{Ou as _,Of as a,go as b,xf as c,uf as d,Xd as f,Qu as g,su as h,Tf as i,rf as l,Jd as m,Cf as n,Ef as o,Yd as p,Sf as r,$d as s,wf as t,ff as u,Du as v,G as x,fl as y};

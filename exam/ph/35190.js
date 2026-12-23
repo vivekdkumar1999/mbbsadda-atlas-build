@@ -1,1 +1,1 @@
-mbaPh("35190",{"n":[],"f":["lab-gram-6"],"c":[{"h":"staphylococcus","s":[["v",0,0,3.93,"Read under oil immersion","**Purple cocci in clusters**: Gram positive, like Staphylococcus. **Pink rods**: Gram negative bacilli. Say reaction, shape, arrangement, background cells."]]}]});
+mbaPh("35190",{"n":[],"f":["lab-gram-6"],"c":[{"h":"staphylococcus","s":[["v",0,0,6.5,"Read under oil immersion","**Purple cocci in clusters**: Gram positive, like Staphylococcus. **Pink rods**: Gram negative bacilli. Say reaction, shape, arrangement, background cells."]]}]});

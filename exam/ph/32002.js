@@ -1,1 +1,1 @@
-mbaPh("32002",{"n":[],"f":["lab-catalase-4"],"c":[{"h":"procedure","s":[["v",0,0,3.93,"Oxidase","Colony rubbed on the wet paper with a stick or platinum loop. **Deep purple within 10 seconds: positive** (Pseudomonas, Vibrio, Neisseria). E. coli: negative."]]}]});
+mbaPh("32002",{"n":[],"f":["lab-catalase-4"],"c":[{"h":"procedure","s":[["v",0,0,6.5,"Oxidase","Colony rubbed on the wet paper with a stick or platinum loop. **Deep purple within 10 seconds: positive** (Pseudomonas, Vibrio, Neisseria). E. coli: negative."]]}]});

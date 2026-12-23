@@ -1,1 +1,1 @@
-mbaPh("35126",{"n":[],"f":["eye-8"],"c":[{"h":"hirschbergtest","s":[["v",0,0,3.53,"Hirschberg test","Torch in the midline, 33 cm away. **White dot in the centre of both pupils**: straight eyes. Each mm off is about 7 degrees: pupil edge **15**, limbus **45**."]]}]});
+mbaPh("35126",{"n":[],"f":["eye-8"],"c":[{"h":"hirschbergtest","s":[["v",0,0,7.0,"Hirschberg test","Torch in the midline, 33 cm away. **White dot in the centre of both pupils**: straight eyes. Each mm off is about 7 degrees: pupil edge **15**, limbus **45**."]]}]});

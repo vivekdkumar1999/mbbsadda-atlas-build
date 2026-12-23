@@ -1,1 +1,1 @@
-mbaPh("32000",{"n":[],"f":["lab-slopes-3"],"c":[{"h":"procedure","s":[["v",0,0,6.0,"TSI: read at 18 to 24 hours","**Yellow: acid. Red: alkaline. Black: H2S. Cracks: gas.** E. coli yellow all through, with gas. **S. Typhi: red slope, yellow butt, a little H2S, no gas.**"]]}]});
+mbaPh("32000",{"n":[],"f":["lab-slopes-3"],"c":[{"h":"procedure","s":[["v",0,0,6.5,"TSI: read at 18 to 24 hours","**Yellow: acid. Red: alkaline. Black: H2S. Cracks: gas.** E. coli yellow all through, with gas. **S. Typhi: red slope, yellow butt, a little H2S, no gas.**"]]}]});

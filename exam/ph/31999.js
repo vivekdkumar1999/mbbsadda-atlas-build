@@ -1,1 +1,1 @@
-mbaPh("31999",{"n":[],"f":["lab-slopes"],"c":[{"h":"procedure","s":[["v",0,4.2,8.4,"Urease: Christensen's agar","Urea becomes ammonia: **pink is positive**. **Proteus all pink within 4 hours**; Klebsiella slow, slope only. E. coli negative. H. pylori very strong."]]}]});
+mbaPh("31999",{"n":[],"f":["lab-slopes-2"],"c":[{"h":"procedure","s":[["v",0,0,6.0,"Urease: Christensen's agar","Urea becomes ammonia: **pink is positive**. **Proteus all pink within 4 hours**; Klebsiella slow, slope only. E. coli negative. H. pylori very strong."]]}]});

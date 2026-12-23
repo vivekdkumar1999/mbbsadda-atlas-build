@@ -1,1 +1,1 @@
-mbaPh("34220",{"n":[],"f":["injections"],"c":[{"h":"givingtheinjection","s":[["v",0,0,3.8,"Intradermal: 10 to 15 degrees","26 to 27G, **bevel up, almost flat**. 0.1 mL raises a **pale bleb**; no bleb: too deep. Mantoux: read the **induration at 48 to 72 hours**."]]}]});
+mbaPh("34220",{"n":[],"f":["injections-1"],"c":[{"h":"givingtheinjection","s":[["v",0,0,3.53,"Intradermal: 10 to 15 degrees","26 to 27G, **bevel up, almost flat**. 0.1 mL raises a **pale bleb**; no bleb: too deep. Mantoux: read the **induration at 48 to 72 hours**."]]}]});

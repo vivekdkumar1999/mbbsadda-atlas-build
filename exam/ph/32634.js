@@ -1,1 +1,1 @@
-mbaPh("32634",{"n":[],"f":["ent"],"c":[{"h":"procedure","s":[["v",0,26.6,30.4,"Nose","**Lift the tip** with your thumb and light the vestibule first. Then the Thudicum speculum: septum, turbinates, middle meatus. Pus there: sinusitis. Pale smooth mass: polyp."]]}]});
+mbaPh("32634",{"n":[],"f":["ent-9"],"c":[{"h":"procedure","s":[["v",0,0,3.53,"Nose","**Lift the tip** with your thumb and light the vestibule first. Then the Thudicum speculum: septum, turbinates, middle meatus. Pus there: sinusitis. Pale smooth mass: polyp."]]}]});

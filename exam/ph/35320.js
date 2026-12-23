@@ -1,1 +1,1 @@
-mbaPh("35320",{"n":[],"f":["cranial"],"c":[{"h":"clinicaltestoftheolfactorynerve","s":[["v",0,0,3.333,"I. Smell","Eyes closed, **one nostril closed**. A familiar, **non-irritant** smell: coffee, clove, soap. Not ammonia. Lost on one side: olfactory groove tumour."]]}]});
+mbaPh("35320",{"n":[],"f":["cranial-2"],"c":[{"h":"clinicaltestoftheolfactorynerve","s":[["v",0,0,3.07,"I. Smell","Eyes closed, **one nostril closed**. A familiar, **non-irritant** smell: coffee, clove, soap. Not ammonia. Lost on one side: olfactory groove tumour."]]}]});

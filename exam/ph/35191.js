@@ -1,1 +1,1 @@
-mbaPh("35191",{"n":[],"f":["lab-albert"],"c":[{"h":"corynebacterium","s":[["v",0,12.6,16.8,"Read","**Green bacilli with bluish black granules** at the ends, in V and L shapes (Chinese letters): suggests **Corynebacterium diphtheriae**."]]}]});
+mbaPh("35191",{"n":[],"f":["lab-albert-4"],"c":[{"h":"corynebacterium","s":[["v",0,0,3.93,"Read","**Green bacilli with bluish black granules** at the ends, in V and L shapes (Chinese letters): suggests **Corynebacterium diphtheriae**."]]}]});

@@ -1,0 +1,1 @@
+mbaPh("35226",{"n":[],"f":["lab-india"],"c":[{"h":"1cryptococcusneoformans","s":[["v",0,8.4,12.6,"Read","**Budding yeast in a wide clear capsule** on black: **Cryptococcus neoformans**. Thin halo, no bud: a lymphocyte. Thick dark rim: an air bubble."]]}]});

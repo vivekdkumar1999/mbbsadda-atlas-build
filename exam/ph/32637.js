@@ -1,0 +1,1 @@
+mbaPh("32637",{"n":[],"f":["ent"],"c":[{"h":"howtouseit","s":[["v",0,3.8,7.6,"Ear: otoscopy","Adult: pull the pinna **up and back**; infant: down and back. Speculum only in the outer part. Normal drum: pearly grey, **cone of light in the anteroinferior quadrant**."]]}]});

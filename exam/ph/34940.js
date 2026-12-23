@@ -1,0 +1,1 @@
+mbaPh("34940",{"n":[],"f":["general"],"c":[{"h":"examinationfindingsandmeaning","a":"pallorlookat","s":[["v",0,3.8,7.6,"Pallor","He looks **up**. Pull the lower lid down gently: the inner surface is **red** when normal, **pale** in anaemia. Then tongue, palms and nails, in daylight."]]}]});

@@ -1,0 +1,1 @@
+mbaPh("34840",{"n":[],"f":["abdomen"],"c":[{"h":"examination","a":"bimanualpalpationofkidney","s":[["v",0,26.667,30,"Kidneys: bimanual palpation","Left hand **behind the loin**, right hand in front **below the costal margin**. He breathes in: the lower pole slips between the hands. Flick from behind: it bounces (ballottement)."]]}]});

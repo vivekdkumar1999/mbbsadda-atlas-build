@@ -1,0 +1,1 @@
+mbaPh("34053",{"n":[],"f":["newborn"],"c":[{"h":"3examinationfindingsinthiscase","a":"respiratoryrate64withmild","s":[["v",0,3.8,7.6,"Breathing","Count for one minute by watching the **abdomen** rise. Normal **40 to 60**; **60 or more is fast**. Look for chest indrawing, grunting, nasal flaring, blue colour."]]}]});

@@ -1,0 +1,1 @@
+mbaPh("35098",{"n":[],"f":["thyroid"],"c":[{"h":"lidsignsofthyroideyedisease","s":[["v",0,19,22.8,"Signs of toxicity: eyes","**Lid lag** (von Graefe): he follows your finger slowly **down**; the upper lid stays behind and white shows above the iris. Look from above and behind for proptosis."]]}]});

@@ -1,0 +1,1 @@
+mbaPh("31996",{"n":[],"f":["lab-indole"],"c":[{"h":"procedure","s":[["v",0,0,4.2,"Kovac's reagent down the side","Peptone water culture of 24 to 48 hours. **0.5 mL of Kovac reagent** down the side. **Do not shake.**"],["v",0,4.2,8.4,"Red ring","**Red ring: indole positive** (E. coli, Proteus vulgaris, Vibrio cholerae). **Yellow: negative** (Klebsiella, Salmonella)."]]}]});

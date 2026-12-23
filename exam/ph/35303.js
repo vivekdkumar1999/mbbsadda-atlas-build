@@ -1,0 +1,1 @@
+mbaPh("35303",{"n":[],"f":["general"],"c":[{"h":"counttherespiratoryrate","s":[["v",0,0,3.8,"Vital signs","**Pulse** for a full minute. Keep your fingers there and count the **breaths** without telling him."]]}]});

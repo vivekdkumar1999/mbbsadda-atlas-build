@@ -1,0 +1,1 @@
+mbaPh("32841",{"n":[],"f":["eye"],"c":[{"h":"torchlightobliqueillumination","s":[["v",0,0,3.8,"Torch examination, front to back","Light from the **side**. In order: lids, conjunctiva, cornea, anterior chamber, iris, pupil, lens. Ciliary congestion + small pupil: iritis. Hazy cornea + mid-dilated: glaucoma."]]}]});

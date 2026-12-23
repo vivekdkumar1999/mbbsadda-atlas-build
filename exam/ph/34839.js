@@ -1,0 +1,1 @@
+mbaPh("34839",{"n":[],"f":["abdomen"],"c":[{"h":"examination","a":"murphysignplace","s":[["v",0,16.667,20,"Murphy sign","Press at the tip of the **right 9th costal cartilage** and ask for a **deep breath in**. He stops suddenly because of pain: positive (acute cholecystitis)."]]}]});

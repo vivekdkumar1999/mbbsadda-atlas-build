@@ -1,0 +1,1 @@
+mbaPh("31329",{"n":[],"f":["lab-hay"],"c":[{"h":"procedure","s":[["v",0,0,4.2,"Hay's test: sprinkle sulphur","Still surface. Sprinkle a pinch of **fine, dry sulphur**. **Do not shake.**"],["v",0,4.2,8.4,"It sinks: bile salts","**Sinks: bile salts are present**, they lower the surface tension. **Floats: none**, as on water."]]}]});

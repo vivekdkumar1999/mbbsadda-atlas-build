@@ -1,0 +1,1 @@
+mbaPh("32647",{"n":[],"f":["epistaxis"],"c":[{"h":"anteriornasalpacksteps","s":[["v",0,3.8,7.6,"Still bleeding: anterior pack","**Ribbon gauze** with liquid paraffin, in layers from the **floor upwards**. Out after **24 to 48 hours**. Blood still runs down the throat: **posterior bleed**, posterior pack."]]}]});

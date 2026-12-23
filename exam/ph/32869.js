@@ -1,0 +1,1 @@
+mbaPh("32869",{"n":[],"f":["eyedrops"],"c":[{"h":"howtoinstilthedropsandreduceabsorption","s":[["v",0,0,3.8,"Head back, pull the lid down","Wash your hands. Check the **name, the eye and the date** on the bottle."],["v",0,3.8,7.6,"Close, press the inner corner","Close the eye gently. **Press over the lacrimal sac** for 1 to 2 minutes."]]}]});

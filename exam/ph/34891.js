@@ -1,0 +1,1 @@
+mbaPh("34891",{"n":[],"f":["obstetric"],"c":[{"h":"signsabdomen","a":"fetalheadhighfifths","s":[["v",0,15.2,19,"Fourth Leopold: pelvic grip","Turn to **face her feet**. Fingers of both hands slide down beside the head. Hands **meet** below it: not engaged. Hands stay **apart**: engaged."]]}]});

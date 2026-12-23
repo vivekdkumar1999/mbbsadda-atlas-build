@@ -1,0 +1,1 @@
+mbaPh("32650",{"n":[],"f":["ent"],"c":[{"h":"howtouseit","s":[["v",0,34.2,38,"Mouth and tonsils","Depressor flat on the **front two thirds of the tongue**, not the back: no gag. Tonsils: size (grade 1 to 4), pus, membrane, **flush of the anterior pillar**. Palate moves equally?"]]}]});

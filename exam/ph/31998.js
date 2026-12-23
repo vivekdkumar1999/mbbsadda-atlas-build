@@ -1,0 +1,1 @@
+mbaPh("31998",{"n":[],"f":["lab-slopes"],"c":[{"h":"procedure","s":[["v",0,0,4.2,"Simmons citrate","Light inoculum, 24 to 48 hours. **Growth and blue: positive (Klebsiella). Stays green: negative (E. coli, Shigella, S. Typhi).**"]]}]});

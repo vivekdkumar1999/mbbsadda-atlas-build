@@ -1,0 +1,1 @@
+mbaPh("35192",{"n":[],"f":["lab-hanging"],"c":[{"h":"vibriocholerae","s":[["v",0,12.6,16.8,"True motility: darting","Cells **cross the field in different directions: motile**. Darting like shooting stars: **Vibrio cholerae**. All drift one way: only a current, the seal leaks."]]}]});

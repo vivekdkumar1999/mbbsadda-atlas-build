@@ -1,0 +1,1 @@
+mbaPh("35372",{"n":[],"f":["injections"],"c":[{"h":"immediatesteps","s":[["v",0,15.2,19,"Anaphylaxis: adrenaline in the outer thigh","Adrenaline **1 in 1000, 0.5 mL (0.5 mg) IM**, middle of the **outer thigh**, 90 degrees, through the clothes if needed. No better: **repeat after 5 minutes**."]]}]});

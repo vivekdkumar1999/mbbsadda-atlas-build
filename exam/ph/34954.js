@@ -1,0 +1,1 @@
+mbaPh("34954",{"n":[],"f":["vaccine"],"c":[{"h":"routeandadministrationsteps","s":[["v",0,3.8,7.6,"Pentavalent: left thigh, into the muscle","**6, 10 and 14 weeks, 0.5 mL IM**, 90 degrees, middle third of the **outer front of the thigh**. Never the buttock in an infant: **sciatic nerve**."]]}]});

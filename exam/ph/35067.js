@@ -1,0 +1,1 @@
+mbaPh("35067",{"n":[],"f":["ent-4"],"c":[{"h":"whisperat6metres","s":[["v",0,0,7.0,"Hearing: whisper test","Stand behind and to the side, mouth **60 cm** from the ear you test. **Rub the tragus of the other ear** to mask it. Whisper numbers: he should repeat more than half."]]}]});

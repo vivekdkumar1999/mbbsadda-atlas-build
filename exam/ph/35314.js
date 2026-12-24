@@ -1,0 +1,1 @@
+mbaPh("35314",{"n":[],"f":["cranial-3"],"c":[{"h":"fieldsofvision","s":[["v",0,0,7.0,"II. Visual fields by confrontation","Sit **1 metre** away. He covers one eye, you close the eye opposite. Bring your finger in from outside, **midway between you**, in each quadrant. He should see it when you do."]]}]});

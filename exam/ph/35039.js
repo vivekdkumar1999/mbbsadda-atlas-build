@@ -1,0 +1,1 @@
+mbaPh("35039",{"n":[],"f":["tool-wilde-snare-1","tool-wilde-snare-2"],"c":[{"h":"identificationpoints","s":[["v",0,0,11.0,"Wilde’s aural snare: all sides","The whole instrument in one full turn: front, sides and back."],["v",1,0,11.1,"Wire loop, angled thin tube and sliding finger piece","Wire loop, angled thin tube and sliding finger piece."]]}]});

@@ -1,0 +1,1 @@
+mbaPh("34918",{"n":[],"f":["tool-ring-pessary-1","tool-ring-pessary-2"],"c":[{"h":"identification","s":[["v",0,0,11.0,"Ring pessary: all sides","The whole instrument in one full turn: front, sides and back."],["v",1,0,11.1,"Soft ring, used when and outer size","Soft ring, used when and outer size."]]}]});

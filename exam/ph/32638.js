@@ -1,0 +1,1 @@
+mbaPh("32638",{"n":[],"f":["tool-siegle-1","tool-siegle-2"],"c":[{"h":"identifyingpoints","s":[["v",0,0,11.0,"Siegle’s pneumatic speculum: all sides","The whole instrument in one full turn: front, sides and back."],["v",1,0,11.1,"Rubber cuff on the tip, lens and side nozzle and bulb","Rubber cuff on the tip, lens and side nozzle and bulb."]]}]});

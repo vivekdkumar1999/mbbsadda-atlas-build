@@ -1,0 +1,1 @@
+mbaPh("35044",{"n":[],"f":["tool-lichtwitz-1","tool-lichtwitz-2"],"c":[{"h":"identificationpoints","s":[["v",0,0,11.0,"Lichtwitz antral trocar and cannula: all sides","The whole instrument in one full turn: front, sides and back."],["v",1,0,11.1,"Three-sided sharp point, cannula and hub","Three-sided sharp point, cannula and hub."]]}]});

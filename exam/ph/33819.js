@@ -1,0 +1,1 @@
+mbaPh("33819",{"n":[],"f":["tool-ventouse-1","tool-ventouse-2"],"c":[{"h":"typesandparts","s":[["v",0,0,9.0,"Ventouse, metal cup: all sides","The whole instrument in one full turn: front, sides and back."],["v",1,0,11.1,"Chain and handle, vacuum tube and rim curls inwards","Chain and handle, vacuum tube and rim curls inwards."]]}]});

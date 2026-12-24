@@ -1,0 +1,1 @@
+mbaPh("31977",{"n":[],"f":["tool-slide-staining-1"],"c":[{"h":"astainingexercisetheeightheadings","s":[["v",0,0,11.0,"Slide staining rack: all sides","The whole instrument in one full turn: front, sides and back."]]}]});

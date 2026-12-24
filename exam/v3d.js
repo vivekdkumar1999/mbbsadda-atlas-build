@@ -19,7 +19,7 @@
     draw();f._live=1;return f;}
   function putBone(id,ans){if(!ans||ans.querySelector('.mba-bone'))return;ans.insertBefore(bone(id),ans.firstChild);}
   // Practicals: silent clips like a GIF, each one under the heading that teaches it. Data per answer: exam/ph/<id>.js (scripts/place_films.py)
-  var FILM='https://atlas.mbbsadda.in/exam/',FV='29968855';
+  var FILM='https://atlas.mbbsadda.in/exam/',FV='29968866';
   // Slides, specimens, X-rays, instruments, charts: the camera moves over the answer's own picture, marks one point at a time and says what it is. Data: exam/ph/<id>.js
   var PH={},phw={};window.mbaPh=function(id,d){PH[id]=d;(phw[id]||[]).forEach(function(g){g(d);});phw[id]=[];};
   function phGet(id,cb){if(PH[id])return cb(PH[id]);if(phw[id]){phw[id].push(cb);return;}phw[id]=[cb];var s=document.createElement('script');s.async=true;s.src='https://atlas.mbbsadda.in/exam/ph/'+id+'.js?v='+FV;document.head.appendChild(s);}

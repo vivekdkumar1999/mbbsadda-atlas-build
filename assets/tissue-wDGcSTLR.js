@@ -15,55 +15,62 @@ vec3 tsNrm(sampler2D t, vec3 p, vec3 w, vec3 f, vec3 dx, vec3 dy) {
   vec2 nZ = textureGrad(t, tsUv(p.xy, fz), tsUv(dx.xy, fz), tsUv(dy.xy, fz)).xy * 2.0 - 1.0;
   vec2 dX = tsRotV(nX, fx), dY = tsRotV(nY, fy), dZ = tsRotV(nZ, fz);
   return vec3(0.0, dX.y, dX.x) * w.x + vec3(dY.x, 0.0, dY.y) * w.y + vec3(dZ.x, dZ.y, 0.0) * w.z;
-}`;function U(e,t,n={}){if(!S||e.userData.tissue)return e;let r=T[t];if(!r)return e;e.userData.tissue=t;let i=I(n),a=L(t,i),o=`${i}/${t}`,s=n.tendon?L(`tendon`,i):null,c=`${i}/tendon`,l=T.tendon,u=n.scale??1,d=!!n.axis&&!!r.fib,f=!d&&!!n.fibre&&!!r.fib,p=n.axis?.clone().normalize(),m=r.n*(n.normal??1),h=!!s,g=i===`lite`,_=e;r.coat!==void 0&&_.isMeshPhysicalMaterial&&(_.clearcoat=Math.max(_.clearcoat,r.coat),_.clearcoatRoughness=Math.min(_.clearcoatRoughness||r.coatR||.3,r.coatR??.3));let v=e=>e.toFixed(4),y=r.fade?`1.0 - smoothstep(${v(r.fade[0])}, ${v(r.fade[1])}, tsFoot)`:`1.0`,b=e.onBeforeCompile;e.onBeforeCompile=(t,i)=>{b?.call(e,t,i);let _=B(o,a,u);if(d&&(t.uniforms.tsAxis={value:p}),t.uniforms.tsN=_.n,t.uniforms.tsR=_.r,t.uniforms.tsA=_.a,t.uniforms.tsTile=_.tile,s){let e=B(c,s,u);t.uniforms.tsTN=e.n,t.uniforms.tsTR=e.r,t.uniforms.tsTA=e.a,t.uniforms.tsTileT=e.tile}t.vertexShader=t.vertexShader.replace(`void main() {`,`varying vec3 vTsP;
+}`;function U(e,t,n={}){if(!S||e.userData.tissue)return e;let r=T[t];if(!r)return e;e.userData.tissue=t;let i=I(n),a=L(t,i),o=`${i}/${t}`,s=n.tendon?L(`tendon`,i):null,c=`${i}/tendon`,l=T.tendon,u=n.scale??1,d=!!n.coords&&!!r.fib,f=!d&&!!n.axis&&!!r.fib,p=d||!f&&!!n.fibre&&!!r.fib,m=n.axis?.clone().normalize(),h=r.n*(n.normal??1),g=!!s,_=i===`lite`,v=e;r.coat!==void 0&&v.isMeshPhysicalMaterial&&(v.clearcoat=Math.max(v.clearcoat,r.coat),v.clearcoatRoughness=Math.min(v.clearcoatRoughness||r.coatR||.3,r.coatR??.3));let y=e=>e.toFixed(4),b=r.fade?`1.0 - smoothstep(${y(r.fade[0])}, ${y(r.fade[1])}, tsFoot)`:`1.0`,x=e.onBeforeCompile;e.onBeforeCompile=(i,v)=>{x?.call(e,i,v);let y=B(o,a,u);if(f&&(i.uniforms.tsAxis={value:m}),i.uniforms.tsN=y.n,i.uniforms.tsR=y.r,i.uniforms.tsA=y.a,i.uniforms.tsTile=y.tile,s){let e=B(c,s,u);i.uniforms.tsTN=e.n,i.uniforms.tsTR=e.r,i.uniforms.tsTA=e.a,i.uniforms.tsTileT=e.tile}i.vertexShader=i.vertexShader.replace(`void main() {`,`varying vec3 vTsP;
 varying vec3 vTsN;
 varying vec3 vTsX; varying vec3 vTsY; varying vec3 vTsZ;
-${h?(t.vertexShader.includes(`attribute float aTend;`)?``:`attribute float aTend;
+${g?(i.vertexShader.includes(`attribute float aTend;`)?``:`attribute float aTend;
 `)+`varying float vTsT;`:``}
-${f?(t.vertexShader.includes(`attribute vec3 aFib;`)?``:`attribute vec3 aFib;
+${p?(i.vertexShader.includes(`attribute vec3 aFib;`)?``:`attribute vec3 aFib;
 `)+`varying vec3 vTsF;`:``}
+${d?`attribute vec3 aFC; attribute vec3 aFW; varying vec3 vTsC; varying vec3 vTsB;`:``}
 void main() {`).replace(`#include <begin_vertex>`,`#include <begin_vertex>
   vTsP = position; vTsN = normal;
   vTsX = normalMatrix * vec3(1.0, 0.0, 0.0); vTsY = normalMatrix * vec3(0.0, 1.0, 0.0); vTsZ = normalMatrix * vec3(0.0, 0.0, 1.0);
-  ${h?`vTsT = aTend;`:``}
-  ${f?`vTsF = aFib;`:``}`),t.fragmentShader=t.fragmentShader.replace(`void main() {`,`${d?`uniform vec3 tsAxis;`:``}
+  ${g?`vTsT = aTend;`:``}
+  ${p?`vTsF = aFib;`:``}
+  ${d?`vTsC = aFC; vTsB = aFW;`:``}`),i.fragmentShader=i.fragmentShader.replace(`void main() {`,`${f?`uniform vec3 tsAxis;`:``}
 uniform sampler2D tsN; uniform sampler2D tsR; uniform sampler2D tsA; uniform float tsTile;
-${h?`uniform sampler2D tsTN; uniform sampler2D tsTR; uniform sampler2D tsTA; uniform float tsTileT; varying float vTsT;`:``}
+${g?`uniform sampler2D tsTN; uniform sampler2D tsTR; uniform sampler2D tsTA; uniform float tsTileT; varying float vTsT;`:``}
 varying vec3 vTsP; varying vec3 vTsN; varying vec3 vTsX; varying vec3 vTsY; varying vec3 vTsZ;
-${f?`varying vec3 vTsF;`:``}
+${p?`varying vec3 vTsF;`:``}
+${d?`varying vec3 vTsC; varying vec3 vTsB;`:``}
 ${H}
 void main() {`).replace(`#include <color_fragment>`,`#include <color_fragment>
-  vec3 tsW = pow(abs(normalize(vTsN)), vec3(${(n.sharp??4).toFixed(1)}));
+  ${d?`vec3 tsFf = normalize(vTsF + 1e-6), tsFw = normalize(vTsB - tsFf * dot(vTsB, tsFf) + 1e-6), tsFs = cross(tsFf, tsFw); vec3 tsNn = normalize(vTsN); tsNn = vec3(dot(tsNn, tsFs), dot(tsNn, tsFf) * 0.6, dot(tsNn, tsFw));`:`vec3 tsNn = normalize(vTsN);`}
+  vec3 tsW = pow(abs(tsNn), vec3(${(n.sharp??4).toFixed(1)}));
   tsW /= (tsW.x + tsW.y + tsW.z);
-  vec3 tsP = vTsP * tsTile;
-  vec3 tsF = ${f?`normalize(vTsF + 1e-6)`:d?`tsAxis`:`vec3(0.0, 1.0, 0.0)`};
+  vec3 tsO = ${d?`vTsC`:`vTsP`};
+  vec3 tsP = tsO * tsTile;
+  vec3 tsF = ${d?`vec3(0.0, 1.0, 0.0)`:p?`normalize(vTsF + 1e-6)`:f?`tsAxis`:`vec3(0.0, 1.0, 0.0)`};
   vec3 tsDx = dFdx(tsP), tsDy = dFdy(tsP);
   // tile footprint of one pixel: far away the fibre detail fades out instead of shimmering
   float tsFoot = max(length(tsDx), length(tsDy));
-  float tsFade = ${y};
+  float tsFade = ${b};
   vec3 tsAlb = tsTex(tsA, tsP, tsW, tsF, tsDx, tsDy);
   vec3 tsRo = tsTex(tsR, tsP, tsW, tsF, tsDx, tsDy);
   diffuseColor.rgb *= max(vec3(0.0), vec3(1.0) + (tsAlb - 0.5) * 2.0 * ${r.alb.toFixed(3)} * mix(0.5, 1.0, tsFade));
   diffuseColor.rgb *= mix(1.0, tsRo.g, ${r.ao.toFixed(3)} * tsFade);
+  ${t===`muscle`?`diffuseColor.rgb *= vec3(0.87, 0.70, 0.68); // fresh muscle: a deep, slightly brown red`:``}
   float tsTw = 0.0;
   vec3 tsPT = vec3(0.0), tsDxT = vec3(0.0), tsDyT = vec3(0.0), tsTRo = vec3(0.5, 1.0, 0.5);
-  ${h?`tsTw = smoothstep(0.15, 0.85, vTsT);
-  tsPT = vTsP * tsTileT; tsDxT = dFdx(tsPT); tsDyT = dFdy(tsPT);
+  ${g?`tsTw = smoothstep(0.15, 0.85, vTsT);
+  tsPT = tsO * tsTileT; tsDxT = dFdx(tsPT); tsDyT = dFdy(tsPT);
   if (tsTw > 0.004) {
     // tendon / aponeurosis: pearly cream-white with its own silky fibre texture (replaces the muscle albedo, keeps the AO)
     vec3 tA = tsTex(tsTA, tsPT, tsW, tsF, tsDxT, tsDyT);
-    ${g?``:`tsTRo = tsTex(tsTR, tsPT, tsW, tsF, tsDxT, tsDyT);`}
+    ${_?``:`tsTRo = tsTex(tsTR, tsPT, tsW, tsF, tsDxT, tsDyT);`}
     vec3 tC = vec3(0.79, 0.73, 0.62) * max(vec3(0.0), vec3(1.0) + (tA - 0.5) * 2.0 * ${l.alb.toFixed(3)});
     diffuseColor.rgb = mix(diffuseColor.rgb, tC, tsTw);
   }`:``}`).replace(`#include <roughnessmap_fragment>`,`#include <roughnessmap_fragment>
   roughnessFactor = clamp(roughnessFactor * (1.0 + (tsRo.r - 0.5) * 2.0 * ${r.r.toFixed(3)}), 0.04, 1.0);
-  ${h?`roughnessFactor = mix(roughnessFactor, clamp(0.4 * (1.0 + (tsTRo.r - 0.5) * 2.0 * ${l.r.toFixed(3)}), 0.1, 1.0), tsTw);`:``}`).replace(`#include <normal_fragment_maps>`,`#include <normal_fragment_maps>
+  ${g?`roughnessFactor = mix(roughnessFactor, clamp(0.4 * (1.0 + (tsTRo.r - 0.5) * 2.0 * ${l.r.toFixed(3)}), 0.1, 1.0), tsTw);`:``}`).replace(`#include <normal_fragment_maps>`,`#include <normal_fragment_maps>
   {
-    vec3 dObj = tsNrm(tsN, tsP, tsW, tsF, tsDx, tsDy) * ${m.toFixed(3)} * tsFade;
-    ${h?`if (tsTw > 0.004) {
-      ${g?``:`vec3 dT = tsNrm(tsTN, tsPT, tsW, tsF, tsDxT, tsDyT) * ${(l.n*(n.normal??1)).toFixed(3)} * tsFade;
+    vec3 dObj = tsNrm(tsN, tsP, tsW, tsF, tsDx, tsDy) * ${h.toFixed(3)} * tsFade;
+    ${g?`if (tsTw > 0.004) {
+      ${_?``:`vec3 dT = tsNrm(tsTN, tsPT, tsW, tsF, tsDxT, tsDyT) * ${(l.n*(n.normal??1)).toFixed(3)} * tsFade;
       dObj = mix(dObj, dT, tsTw);`}
     }`:``}
+    ${d?`dObj = tsFs * dObj.x + tsFf * dObj.y + tsFw * dObj.z;`:``}
     vec3 dView = vTsX * dObj.x + vTsY * dObj.y + vTsZ * dObj.z;
     dView -= normal * dot(dView, normal);
     normal = normalize(normal + dView * faceDirection);
@@ -84,4 +91,4 @@ void main() {`).replace(`#include <color_fragment>`,`#include <color_fragment>
     totalEmissiveRadiance += diffuseColor.rgb * tsDeep * max(tsWrap, 0.0) * ${r.sss.toFixed(3)} * 2.0 * tsSss;
     float tsFr = pow(1.0 - clamp(dot(normal, normalize(vViewPosition)), 0.0, 1.0), 2.5);
     totalEmissiveRadiance += diffuseColor.rgb * tsDeep * tsFr * (0.35 + 0.65 * clamp(tsNL + 0.4, 0.0, 1.0)) * ${r.back.toFixed(3)} * tsSss;
-  }`)};let x=e.customProgramCacheKey?.()??``;return e.customProgramCacheKey=()=>`${x}|ts${t}${f?`f`:d?`x`:``}${h?`t`:``}${g?`l`:``}${m.toFixed(2)}${n.sharp??4}`,e}export{M as a,p as c,P as i,U as n,b as o,E as r,y as s,S as t};
+  }`)};let C=e.customProgramCacheKey?.()??``;return e.customProgramCacheKey=()=>`${C}|ts${t}${d?`c`:p?`f`:f?`x`:``}${g?`t`:``}${_?`l`:``}${h.toFixed(2)}${n.sharp??4}`,e}export{M as a,p as c,P as i,U as n,b as o,E as r,y as s,S as t};

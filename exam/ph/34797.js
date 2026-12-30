@@ -1,0 +1,1 @@
+mbaPh("34797",{"n":[],"f":["ptosis-1"],"c":[{"h":"pancoasttumourandhornersyndrome","s":[["v",0,0,7.0,"Height of the opening and MRD1","Lid covers more than **2 mm** of the cornea. Measure the **opening (9 to 10 mm)** and **MRD1**, light spot to lid edge (**4 to 5 mm**). Drop of **2 mild, 3 moderate, 4 severe**. The brow works to help."]]}]});

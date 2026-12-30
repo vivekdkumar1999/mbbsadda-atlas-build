@@ -1,0 +1,1 @@
+mbaPh("35100",{"n":[],"f":["eye-10"],"c":[{"h":"examinationinayoungchild","s":[["v",0,0,7.0,"Digital tension","He looks **down**. Two index fingers on the upper lid above the tarsal plate: **one presses, the other feels**. Compare both eyes. Stony hard: acute glaucoma."]]}]});

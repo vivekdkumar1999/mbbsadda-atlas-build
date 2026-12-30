@@ -1,0 +1,1 @@
+mbaPh("34942",{"n":[],"f":["recovery-1"],"c":[{"h":"statusepilepticusprotocol","s":[["v",0,0,7.0,"On the side, mouth down","Fit over, breathing: **on the side, top knee bent, head back, mouth pointing down**. **Nothing in the mouth**, do not hold him down. Time it: over **5 minutes is status epilepticus**."]]}]});

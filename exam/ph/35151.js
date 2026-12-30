@@ -1,0 +1,1 @@
+mbaPh("35151",{"n":[],"f":["region-thyroid-1"],"c":[{"h":"howtodescribeitinexamorder","s":[["v",0,0,9.0,"Thyroid gland and its relations: the whole region","**Thyroid gland and its relations**: first see how everything lies together, then each structure by name."]]}]});

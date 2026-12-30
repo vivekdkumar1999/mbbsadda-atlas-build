@@ -1,0 +1,1 @@
+mbaPh("35099",{"n":[],"f":["fundusx-1"],"c":[{"h":"evaluation","s":[["v",0,0,7.0,"Red reflex from 25 cm","Dark room, he looks far away. From **25 cm** the pupil glows **red**. Black spots in it are **opacities**: cataract or vitreous blood. No glow: dense cataract, blood, detachment."]]}]});

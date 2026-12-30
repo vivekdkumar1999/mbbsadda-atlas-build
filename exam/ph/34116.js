@@ -1,0 +1,1 @@
+mbaPh("34116",{"n":[],"f":["labour-1"],"c":[{"h":"ifafetalskullisplacedinstead","s":[["v",0,0,6.5,"Before engagement: LOA","The head is above the brim, **occiput to the left and front** (LOA), the commonest. Longitudinal lie, cephalic, vertex. The occiput is the denominator."]]}]});

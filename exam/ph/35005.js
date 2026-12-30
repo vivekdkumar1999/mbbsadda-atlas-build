@@ -1,0 +1,1 @@
+mbaPh("35005",{"n":[],"f":["injections-3"],"c":[{"h":"typhoidconjugatevaccine","s":[["v",0,0,7.0,"Intramuscular: 90 degrees","Thickest part of the **deltoid, 2 to 3 fingers below the acromion**, never lower: radial nerve. 21 to 23G, **straight in at 90 degrees**. Z track for iron."]]}]});

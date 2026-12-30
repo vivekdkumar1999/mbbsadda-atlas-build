@@ -1,0 +1,1 @@
+mbaPh("35048",{"n":[],"f":["dne-2"],"c":[{"h":"nasalpolypwhatyouareremoving","s":[["v",0,0,7.0,"Pass 2: under the middle turbinate","Back a little, then **up and outwards under the middle turbinate**. Uncinate process, **bulla**, hiatus semilunaris. **Pus here: sinusitis. Grey grapes: polyps.**"]]}]});

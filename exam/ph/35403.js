@@ -1,0 +1,1 @@
+mbaPh("35403",{"n":[],"f":["region-superior-mediastinum-1"],"c":[{"h":"mediastinumsubdivisions","s":[["v",0,0,9.0,"Superior mediastinum: the whole region","**Superior mediastinum**: first see how everything lies together, then each structure by name."]]}]});
